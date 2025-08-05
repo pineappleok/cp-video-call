@@ -1,0 +1,37 @@
+{
+  "name": "cp-video-call",
+  "version": "1.0.0",
+  "main": "./cp-video-call.umd.js",
+  "module": "./cp-video-call.es.js",
+  "types": "./types/index.d.ts",
+  "description": "An Open-source Voice & Video Calling UI Components for Web",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pineappleok/cp-video-call.git",
+    "directory": "Web"
+  },
+  "dependencies": {
+    "@tencentcloud/chat": "^3.5.2",
+    "@tencentcloud/tui-core": "latest",
+    "@tencentcloud/call-engine-js": "~3.2.0"
+},
+  "keywords": [
+    "call",
+    "video call",
+    "audio call",
+    "callkit",
+    "uikit",
+    "call uikit",
+    "video",
+    "audio",
+    "TRTC",
+    "camera",
+    "microphone",
+    "webrtc",
+    "real-time communication",
+    "javascript",
+    "rtc",
+    "cp-video-call"
+  ]
+}

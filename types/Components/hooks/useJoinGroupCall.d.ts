@@ -1,0 +1,9 @@
+export declare function useJoinGroupCall(): {
+    roomId: any;
+    roomIdType: any;
+    groupId: any;
+    callMediaType: any;
+    groupCallMembers: any;
+    callStatus: any;
+    callId: any;
+};
